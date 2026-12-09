@@ -1,0 +1,6 @@
+@model IReadOnlyList<Service>
+@{ ViewData["Title"] = "Danışmanlık hizmetleri"; ViewData["Description"] = "Bireysel, online, sporcu, aile, bitkisel beslenme ve kurumsal danışmanlık hizmetleri."; }
+<partial name="_Breadcrumb" model='new Breadcrumb("Hizmetler")' />
+<partial name="_Hero" model='new HeroViewModel("DANIŞMANLIK HİZMETLERİ", "Sizin hayatınız. Sizin dengeniz.", "Farklı ihtiyaçlar, ortak bir yaklaşım: sizi dinlemek ve birlikte uygulanabilir adımlar keşfetmek.")' />
+<section class="section section-first"><div class="container"><h2 class="sr-only">Danışmanlık seçenekleri</h2><div class="row g-4">@foreach (var service in Model) { <div class="col-12 col-md-6 col-lg-4"><partial name="_ServiceCard" model="service" /></div> }</div></div></section>
+<partial name="_CallToAction" />

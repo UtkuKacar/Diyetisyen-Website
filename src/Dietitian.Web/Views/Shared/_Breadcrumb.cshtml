@@ -1,0 +1,2 @@
+@model Breadcrumb
+<nav class="container breadcrumb" aria-label="İçerik yolu"><ol><li><a href="/">Ana sayfa</a></li>@if (Model.ParentTitle is not null) { <li><a href="@Model.ParentUrl">@Model.ParentTitle</a></li> }<li aria-current="page">@Model.Title</li></ol></nav>

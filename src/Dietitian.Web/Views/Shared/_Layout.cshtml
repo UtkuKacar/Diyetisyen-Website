@@ -1,0 +1,39 @@
+@inject IConfiguration Configuration
+@{
+    var title = (ViewData["Title"] as string ?? "İyi beslen, kendine iyi bak") + " · Denge";
+    var description = ViewData["Description"] as string ?? "Hayatınıza uyum sağlayan, sürdürülebilir beslenme danışmanlığı. Denge ile günlük hayatınıza uygun beslenme alışkanlıklarını keşfedin.";
+    var origin = Configuration["Site:BaseUrl"]!.TrimEnd('/');
+    var canonical = origin + Context.Request.Path;
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="@description" />
+    <meta name="theme-color" content="#355C4B" />
+    <meta property="og:title" content="@title" />
+    <meta property="og:description" content="@description" />
+    <meta property="og:type" content="@(ViewData["OgType"] ?? "website")" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:url" content="@canonical" />
+    <meta property="og:image" content="@(origin + "/images/bowl.webp")" />
+    <link rel="canonical" href="@canonical" />
+    <link rel="icon" type="image/svg+xml" href="~/images/favicon.svg" />
+    <link rel="stylesheet" href="~/fonts/inter.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/fonts/playfair.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/lib/bootstrap/bootstrap-grid.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <title>@title</title>
+    <script src="~/js/site.js" asp-append-version="true" defer></script>
+</head>
+<body itemscope itemtype="https://schema.org/WebSite">
+    <meta itemprop="name" content="Denge · Beslenme danışmanlığı" />
+    <a class="skip-link" href="#main-content">İçeriğe geç</a>
+    <partial name="_Navbar" />
+    <main id="main-content" tabindex="-1">@RenderBody()</main>
+    <partial name="_Footer" />
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

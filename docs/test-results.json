@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-09",
+  "passed": 44,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "integration",
+      "counts": {
+        "total": 31,
+        "executed": 31,
+        "passed": 31,
+        "failed": 0,
+        "error": 0,
+        "timeout": 0,
+        "aborted": 0,
+        "inconclusive": 0,
+        "passedButRunAborted": 0,
+        "notRunnable": 0,
+        "notExecuted": 0,
+        "disconnected": 0,
+        "warning": 0,
+        "completed": 0,
+        "inProgress": 0,
+        "pending": 0
+      },
+      "tests": [
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/blog?category=mutfak-notlari\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/hizmetler/bireysel-beslenme\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Missing_antiforgery_token_is_rejected(path: \"/iletisim\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/hizmetler\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Contact_length_limit_is_enforced_without_browser_validation",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Unknown_routes_and_slugs_have_custom_404(path: \"/hizmetler/missing\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/hakkimda\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Sitemap_and_robots_are_valid_and_demo_is_disallowed",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/kvkk\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/gizlilik\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Unknown_routes_and_slugs_have_custom_404(path: \"/blog/missing\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/iletisim\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Rate_limit_is_five_posts_per_policy_and_does_not_limit_GET",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Valid_forms_use_PRG_and_do_not_claim_email_delivery(path: \"/iletisim\", expected: \"Mesajınız kaydedildi.\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Invalid_email_enum_and_privacy_are_rejected_by_server",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Production_https_has_HSTS_and_secure_antiforgery_cookie",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Unknown_routes_and_slugs_have_custom_404(path: \"/missing-page\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Exceptions_render_500_without_stack_trace",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Security_headers_apply_to_HTML_and_static_assets",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Invalid_appointment_preserves_errors_and_does_not_redirect",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Missing_antiforgery_token_is_rejected(path: \"/randevu\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Token_from_another_browser_cookie_cannot_be_reused",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/blog\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/randevu\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Pages_render_Turkish_semantic_HTML_with_unique_metadata(path: \"/blog/kucuk-adimlar\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Contact_input_is_encoded_when_redisplayed_and_honeypot_is_rejected",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Every_seeded_service_and_article_detail_is_reachable",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Valid_forms_use_PRG_and_do_not_claim_email_delivery(path: \"/randevu\", expected: \"Talebiniz kaydedildi.\")",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Oversized_body_is_rejected_before_form_parsing",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.IntegrationTests.WebsiteTests.Unknown_routes_and_slugs_have_custom_404(path: \"/blog?category=missing\")",
+          "outcome": "Passed"
+        }
+      ]
+    },
+    {
+      "suite": "unit",
+      "counts": {
+        "total": 13,
+        "executed": 13,
+        "passed": 13,
+        "failed": 0,
+        "error": 0,
+        "timeout": 0,
+        "aborted": 0,
+        "inconclusive": 0,
+        "passedButRunAborted": 0,
+        "notRunnable": 0,
+        "notExecuted": 0,
+        "disconnected": 0,
+        "warning": 0,
+        "completed": 0,
+        "inProgress": 0,
+        "pending": 0
+      },
+      "tests": [
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Valid_contact_is_stored_and_invalid_contact_is_not",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Cancellation_does_not_create_a_record",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Published_blog_excludes_drafts_future_dates_missing_dates_and_disabled_categories",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Bounded_repository_rejects_overflow_under_concurrent_writes",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Undefined_enum_and_unread_notice_are_rejected",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Valid_appointment_is_pending_and_trimmed_without_personal_data_in_result",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Draft_slug_is_not_exposed",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Missing_or_inactive_service_cannot_be_booked(inactive: False)",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Yesterday_in_Istanbul_is_rejected_even_when_UTC_day_is_earlier",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Capacity_failure_is_returned_as_validation_result",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Inactive_service_is_not_listed_or_resolved_by_slug",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Missing_or_inactive_service_cannot_be_booked(inactive: True)",
+          "outcome": "Passed"
+        },
+        {
+          "name": "Dietitian.UnitTests.BusinessRulesTests.Application_validates_email_and_length_without_MVC",
+          "outcome": "Passed"
+        }
+      ]
+    }
+  ]
+}

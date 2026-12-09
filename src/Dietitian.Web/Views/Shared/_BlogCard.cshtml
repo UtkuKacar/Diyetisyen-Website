@@ -1,0 +1,6 @@
+@model BlogPost
+<article class="blog-card">
+    <a class="blog-image" href="/blog/@Model.Slug" tabindex="-1" aria-label="@Model.Title"><img src="@Model.ImageUrl" srcset="@(Model.ImageUrl.Replace(".webp", "-640.webp")) 640w, @Model.ImageUrl 1600w" sizes="(min-width: 1200px) 370px, (min-width: 768px) 50vw, 100vw" alt="@Model.ImageAlt" loading="lazy" width="600" height="440" /><span class="image-label">@Model.Category.Name</span></a>
+    <div class="blog-meta"><time datetime="@Model.PublishedAtUtc?.ToString("yyyy-MM-dd")">@Model.PublishedAtUtc?.ToString("d MMMM yyyy", CultureInfo.GetCultureInfo("tr-TR"))</time><span>@Model.ReadingMinutes dk okuma</span></div>
+    <h3><a href="/blog/@Model.Slug">@Model.Title</a></h3><p>@Model.Summary</p><a class="text-link" href="/blog/@Model.Slug">Yazıyı oku<span class="sr-only">: @Model.Title</span></a>
+</article>

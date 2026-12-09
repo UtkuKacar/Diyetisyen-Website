@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Dietitian.Domain/Dietitian.Domain.csproj" />
+    <Project Path="src/Dietitian.Application/Dietitian.Application.csproj" />
+    <Project Path="src/Dietitian.Infrastructure/Dietitian.Infrastructure.csproj" />
+    <Project Path="src/Dietitian.Web/Dietitian.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Dietitian.UnitTests/Dietitian.UnitTests.csproj" />
+    <Project Path="tests/Dietitian.IntegrationTests/Dietitian.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

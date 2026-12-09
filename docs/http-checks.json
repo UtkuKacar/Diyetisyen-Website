@@ -1,0 +1,31 @@
+{
+  "pages": 20,
+  "page_statuses": {
+    "/": 200,
+    "/hakkimda": 200,
+    "/hizmetler": 200,
+    "/blog": 200,
+    "/randevu": 200,
+    "/iletisim": 200,
+    "/kvkk": 200,
+    "/gizlilik": 200,
+    "/hizmetler/bireysel-beslenme": 200,
+    "/hizmetler/online-danismanlik": 200,
+    "/hizmetler/sporcu-beslenmesi": 200,
+    "/hizmetler/ailede-beslenme": 200,
+    "/hizmetler/bitkisel-beslenme": 200,
+    "/hizmetler/kurumsal-calismalar": 200,
+    "/blog/kucuk-adimlar": 200,
+    "/blog/haftalik-mutfak-plani": 200,
+    "/blog/sofrada-kendinize-alan": 200,
+    "/blog/mevsimin-renkleri": 200,
+    "/blog/ilk-gorusme": 200,
+    "/blog/beslenme-bilgisi": 200
+  },
+  "assets_checked": 32,
+  "links_checked": 30,
+  "request_body_limit": 413,
+  "compression": "gzip",
+  "duplicate_ids": 0,
+  "external_runtime_assets": 0
+}

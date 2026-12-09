@@ -1,0 +1,39 @@
+name: .NET CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: 1
+      VSTEST_ARTIFACTS_DIRECTORY: ${{ github.workspace }}/TestResults
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+      - name: Restore and audit dependencies
+        run: dotnet restore DietitianWebsite.slnx -p:NuGetAudit=true -p:NuGetAuditMode=all
+      - name: Build
+        run: dotnet build DietitianWebsite.slnx -c Release --no-restore
+      - name: Test
+        run: dotnet test DietitianWebsite.slnx -c Release --no-build --logger trx --results-directory TestResults
+      - name: Dependency report
+        run: dotnet list DietitianWebsite.slnx package --vulnerable --include-transitive --no-restore
+      - name: Publish web application
+        run: dotnet publish src/Dietitian.Web -c Release --no-build --output publish
+      - name: Upload build and test results
+        uses: actions/upload-artifact@v4
+        with:
+          name: dietitian-web
+          path: |
+            publish/
+            TestResults/*.trx
+          retention-days: 7

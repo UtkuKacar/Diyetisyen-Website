@@ -1,0 +1,6 @@
+@model BlogIndexViewModel
+@{ ViewData["Title"] = "Beslenme günlüğü"; ViewData["Description"] = "Günlük yaşam, mutfak notları ve farkındalık üzerine yazılar. Denge beslenme günlüğü."; }
+<partial name="_Breadcrumb" model='new Breadcrumb("Blog")' />
+<partial name="_Hero" model='new HeroViewModel("BESLENME GÜNLÜĞÜ", "İyi yaşam için küçük notlar.", "Biraz merak, biraz ilham. Günlük hayatınıza farklı bir gözle bakmak için.")' />
+<section class="section section-first"><div class="container"><h2 class="sr-only">Günlükten yazılar</h2><nav class="category-filters" aria-label="Blog kategorileri"><a href="/blog" class="@(Model.Category is null ? "selected" : "")" aria-current="@(Model.Category is null ? "page" : null)">Tüm yazılar</a>@foreach (var category in Model.Categories) { <a href="/blog?category=@category.Slug" class="@(Model.Category == category.Slug ? "selected" : "")" aria-current="@(Model.Category == category.Slug ? "page" : null)">@category.Name</a> }</nav><div class="row g-5">@foreach (var post in Model.Posts) { <div class="col-12 col-md-6 col-lg-4"><partial name="_BlogCard" model="post" /></div> }</div></div></section>
+<partial name="_CallToAction" />

@@ -1,0 +1,5 @@
+@model int
+@{
+    ViewData["Title"] = Model == 404 ? "Sayfa bulunamadı" : Model == 429 ? "Kısa bir mola" : "İşlem tamamlanamadı";
+}
+<section class="error-page container"><span class="eyebrow">@Model</span><h1>@ViewData["Title"]</h1><p>@(Model == 404 ? "Aradığınız sayfa taşınmış veya henüz burada olmayabilir." : Model == 429 ? "Kısa sürede çok fazla talep gönderdiniz. Lütfen yaklaşık 10 dakika sonra tekrar deneyin." : "Talep işlenemedi. Bilgilerinizi kontrol edip yeniden deneyebilirsiniz.")</p><a class="button" href="/">Ana sayfaya dön</a></section>

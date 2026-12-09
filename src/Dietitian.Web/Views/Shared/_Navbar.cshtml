@@ -1,0 +1,13 @@
+@{ var path = Context.Request.Path.Value ?? "/"; }
+<header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="Denge ana sayfa"><svg class="brand-icon" aria-hidden="true"><use href="/lib/lucide/sprite.svg#sprout" /></svg><span>denge<span class="brand-dot">.</span><small>BESLENME &amp; DANIŞMANLIK</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-navigation"><svg class="icon" aria-hidden="true"><use href="/lib/lucide/sprite.svg#menu" /></svg></button>
+    <nav id="site-navigation" class="main-nav" aria-label="Ana navigasyon">
+        <a href="/" aria-current="@(path == "/" ? "page" : null)">Ana sayfa</a>
+        <a href="/hakkimda" aria-current="@(path.StartsWith("/hakkimda") ? "page" : null)">Hakkımda</a>
+        <a href="/hizmetler" aria-current="@(path.StartsWith("/hizmetler") ? "page" : null)">Hizmetler</a>
+        <a href="/blog" aria-current="@(path.StartsWith("/blog") ? "page" : null)">Blog</a>
+        <a href="/iletisim" aria-current="@(path.StartsWith("/iletisim") ? "page" : null)">İletişim</a>
+        <a class="button button-small" href="/randevu" aria-current="@(path == "/randevu" ? "page" : null)">Randevu talebi <svg class="icon" aria-hidden="true"><use href="/lib/lucide/sprite.svg#calendar-days" /></svg></a>
+    </nav>
+</div></header>
